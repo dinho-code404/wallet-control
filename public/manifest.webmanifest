@@ -1,0 +1,14 @@
+{
+  "name": "Hamyon — shaxsiy moliya",
+  "short_name": "Hamyon",
+  "description": "Suyuq shisha uslubidagi shaxsiy moliya kuzatuvchisi.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a120c",
+  "theme_color": "#0a120c",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "357x362", "type": "image/png", "purpose": "any" }
+  ]
+}
